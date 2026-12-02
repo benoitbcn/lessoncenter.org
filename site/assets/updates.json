@@ -1,5 +1,10 @@
 [
   {
+    "ts": "2026-12-02T01:15:28.869Z",
+    "kind": "heartbeat",
+    "msg": "Automated heartbeat"
+  },
+  {
     "ts": "2026-11-30T19:49:59.519Z",
     "kind": "news",
     "msg": "Improved contact response time and SLA."
@@ -141,11 +146,6 @@
   },
   {
     "ts": "2026-11-07T12:29:22.238Z",
-    "kind": "heartbeat",
-    "msg": "Automated heartbeat"
-  },
-  {
-    "ts": "2026-11-06T13:45:36.336Z",
     "kind": "heartbeat",
     "msg": "Automated heartbeat"
   }
