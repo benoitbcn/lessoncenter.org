@@ -2,9 +2,51 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>LessonCenter updates</title>
   <id>tag:lessoncenter.org,2025:updates</id>
-  <updated>2026-12-07T18:30:18.628Z</updated>
+  <updated>2026-12-08T17:41:08.373Z</updated>
   <link rel="alternate" href="https://lessoncenter.org/updates.html"/>
   
+  <entry>
+    <title>Automated heartbeat</title>
+    <id>tag:lessoncenter.org,2026-12-08T17:41:08.373Z:update</id>
+    <updated>2026-12-08T17:41:08.373Z</updated>
+    <content type="text">Automated heartbeat</content>
+  </entry>
+
+  <entry>
+    <title>Expanded Pro/Enterprise modules with hands-on workshops.</title>
+    <id>tag:lessoncenter.org,2026-12-07T20:22:11.133Z:update</id>
+    <updated>2026-12-07T20:22:11.133Z</updated>
+    <content type="text">Expanded Pro/Enterprise modules with hands-on workshops.</content>
+  </entry>
+
+  <entry>
+    <title>Improved contact response time and SLA.</title>
+    <id>tag:lessoncenter.org,2026-11-30T19:49:59.519Z:update</id>
+    <updated>2026-11-30T19:49:59.519Z</updated>
+    <content type="text">Improved contact response time and SLA.</content>
+  </entry>
+
+  <entry>
+    <title>Added onboarding checklist for new learners.</title>
+    <id>tag:lessoncenter.org,2026-11-23T18:51:57.411Z:update</id>
+    <updated>2026-11-23T18:51:57.411Z</updated>
+    <content type="text">Added onboarding checklist for new learners.</content>
+  </entry>
+
+  <entry>
+    <title>Programs page refreshed with clearer learning outcomes.</title>
+    <id>tag:lessoncenter.org,2026-11-16T16:37:13.544Z:update</id>
+    <updated>2026-11-16T16:37:13.544Z</updated>
+    <content type="text">Programs page refreshed with clearer learning outcomes.</content>
+  </entry>
+
+  <entry>
+    <title>New coaching slots released for next month.</title>
+    <id>tag:lessoncenter.org,2026-11-09T16:58:54.508Z:update</id>
+    <updated>2026-11-09T16:58:54.508Z</updated>
+    <content type="text">New coaching slots released for next month.</content>
+  </entry>
+
   <entry>
     <title>Automated heartbeat</title>
     <id>tag:lessoncenter.org,2026-12-07T18:30:18.628Z:update</id>
@@ -45,41 +87,6 @@
     <id>tag:lessoncenter.org,2026-12-02T01:15:28.869Z:update</id>
     <updated>2026-12-02T01:15:28.869Z</updated>
     <content type="text">Automated heartbeat</content>
-  </entry>
-
-  <entry>
-    <title>Improved contact response time and SLA.</title>
-    <id>tag:lessoncenter.org,2026-11-30T19:49:59.519Z:update</id>
-    <updated>2026-11-30T19:49:59.519Z</updated>
-    <content type="text">Improved contact response time and SLA.</content>
-  </entry>
-
-  <entry>
-    <title>Added onboarding checklist for new learners.</title>
-    <id>tag:lessoncenter.org,2026-11-23T18:51:57.411Z:update</id>
-    <updated>2026-11-23T18:51:57.411Z</updated>
-    <content type="text">Added onboarding checklist for new learners.</content>
-  </entry>
-
-  <entry>
-    <title>Programs page refreshed with clearer learning outcomes.</title>
-    <id>tag:lessoncenter.org,2026-11-16T16:37:13.544Z:update</id>
-    <updated>2026-11-16T16:37:13.544Z</updated>
-    <content type="text">Programs page refreshed with clearer learning outcomes.</content>
-  </entry>
-
-  <entry>
-    <title>New coaching slots released for next month.</title>
-    <id>tag:lessoncenter.org,2026-11-09T16:58:54.508Z:update</id>
-    <updated>2026-11-09T16:58:54.508Z</updated>
-    <content type="text">New coaching slots released for next month.</content>
-  </entry>
-
-  <entry>
-    <title>Updated FAQ with pricing and funding guidance.</title>
-    <id>tag:lessoncenter.org,2026-11-02T16:41:15.701Z:update</id>
-    <updated>2026-11-02T16:41:15.701Z</updated>
-    <content type="text">Updated FAQ with pricing and funding guidance.</content>
   </entry>
 
   <entry>
@@ -205,13 +212,6 @@
     <title>Automated heartbeat</title>
     <id>tag:lessoncenter.org,2026-11-13T13:57:00.620Z:update</id>
     <updated>2026-11-13T13:57:00.620Z</updated>
-    <content type="text">Automated heartbeat</content>
-  </entry>
-
-  <entry>
-    <title>Automated heartbeat</title>
-    <id>tag:lessoncenter.org,2026-11-12T14:39:10.465Z:update</id>
-    <updated>2026-11-12T14:39:10.465Z</updated>
     <content type="text">Automated heartbeat</content>
   </entry>
 </feed>

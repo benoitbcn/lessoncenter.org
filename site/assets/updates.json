@@ -1,5 +1,10 @@
 [
   {
+    "ts": "2026-12-08T17:41:08.373Z",
+    "kind": "heartbeat",
+    "msg": "Automated heartbeat"
+  },
+  {
     "ts": "2026-12-07T20:22:11.133Z",
     "kind": "news",
     "msg": "Expanded Pro/Enterprise modules with hands-on workshops."
@@ -141,11 +146,6 @@
   },
   {
     "ts": "2026-11-13T13:57:00.620Z",
-    "kind": "heartbeat",
-    "msg": "Automated heartbeat"
-  },
-  {
-    "ts": "2026-11-12T14:39:10.465Z",
     "kind": "heartbeat",
     "msg": "Automated heartbeat"
   }
