@@ -1,5 +1,10 @@
 [
   {
+    "ts": "2026-12-16T01:54:58.888Z",
+    "kind": "heartbeat",
+    "msg": "Automated heartbeat"
+  },
+  {
     "ts": "2026-12-15T02:59:21.101Z",
     "kind": "news",
     "msg": "Published a short guide to picking the right program."
@@ -141,11 +146,6 @@
   },
   {
     "ts": "2026-11-20T14:55:02.719Z",
-    "kind": "heartbeat",
-    "msg": "Automated heartbeat"
-  },
-  {
-    "ts": "2026-11-19T15:16:32.257Z",
     "kind": "heartbeat",
     "msg": "Automated heartbeat"
   }
